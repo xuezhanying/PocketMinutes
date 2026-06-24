@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>技术支持 - Pocket Minutes</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background: #f5f5f7;
+        }
+        .container { background: white; padding: 40px; border-radius: 12px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
+        h1 { font-size: 32px; margin-bottom: 10px; color: #1d1d1f; }
+        h2 { font-size: 24px; margin-top: 30px; margin-bottom: 15px; color: #1d1d1f; }
+        h3 { font-size: 18px; margin-top: 20px; margin-bottom: 10px; color: #1d1d1f; }
+        p { margin-bottom: 15px; color: #6e6e73; }
+        ul { margin-left: 20px; margin-bottom: 15px; }
+        li { margin-bottom: 8px; color: #6e6e73; }
+        a { color: #0071e3; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        .faq-item { margin-bottom: 25px; padding: 20px; background: #f5f5f7; border-radius: 8px; }
+        .faq-question { font-weight: 600; color: #1d1d1f; margin-bottom: 8px; }
+        .faq-answer { color: #6e6e73; }
+        .contact-box { background: #0071e3; color: white; padding: 30px; border-radius: 12px; text-align: center; margin-top: 30px; }
+        .contact-box h2 { color: white; margin-bottom: 15px; }
+        .contact-box a { color: white; text-decoration: underline; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>技术支持</h1>
+        <p>欢迎使用 Pocket Minutes 技术支持。本页面包含常见问题解答和联系方式。</p>
+
+        <h2>常见问题</h2>
+
+        <div class="faq-item">
+            <div class="faq-question">Q: 如何开始使用 Pocket Minutes？</div>
+            <div class="faq-answer">
+                A: 下载应用后，使用Apple账号登录。首次登录会引导您完成简短的设置流程。之后点击"录制"按钮即可开始录音。
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">Q: 录音数据存储在哪里？</div>
+            <div class="faq-answer">
+                A: 录音文件首先保存在您的设备本地。上传后，音频文件安全存储在AWS S3云端，转写文本和会议纪要存储在加密数据库中。所有传输均使用HTTPS加密。
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">Q: 如何删除录音？</div>
+            <div class="faq-answer">
+                A: 在录音列表中，左滑录音项或进入详情页，点击"删除"按钮。删除后的录音会从云端和本地完全移除。
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">Q: 为什么转写不准确？</div>
+            <div class="faq-answer">
+                A: 转写准确度受多种因素影响：环境噪音、说话清晰度、方言口音等。建议：
+                <ul>
+                    <li>在安静环境中录音</li>
+                    <li>手机靠近说话者</li>
+                    <li>选择正确的语言设置</li>
+                    <li>清晰地发音</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">Q: 支持哪些语言？</div>
+            <div class="faq-answer">
+                A: 当前版本支持：
+                <ul>
+                    <li>简体中文</li>
+                    <li>英语（美式/英式）</li>
+                </ul>
+                我们计划在未来版本中添加更多语言支持。
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">Q: 如何升级订阅？</div>
+            <div class="faq-answer">
+                A: 前往"设置" → "订阅" → "升级至Pro"。选择月度或年度计划后通过App Store完成购买。升级立即生效。
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">Q: 免费版有什么限制？</div>
+            <div class="faq-answer">
+                A: 免费版每月提供60分钟转写时长。Pro版提供2,000分钟/月，并包含高级功能如导出、搜索等。
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">Q: 如何取消订阅？</div>
+            <div class="faq-answer">
+                A: 订阅通过Apple App Store管理。取消方式：
+                <ol>
+                    <li>打开iPhone"设置"</li>
+                    <li>点击您的Apple ID</li>
+                    <li>选择"订阅"</li>
+                    <li>找到Pocket Minutes，点击"取消订阅"</li>
+                </ol>
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">Q: 数据安全吗？</div>
+            <div class="faq-answer">
+                A: 是的。我们采取多重安全措施：
+                <ul>
+                    <li>所有数据传输使用TLS加密</li>
+                    <li>数据库静态加密</li>
+                    <li>仅您本人可访问您的录音</li>
+                    <li>定期安全审计</li>
+                </ul>
+                查看完整<a href="privacy.html">隐私政策</a>。
+            </div>
+        </div>
+
+        <div class="faq-item">
+            <div class="faq-question">Q: 可以离线使用吗？</div>
+            <div class="faq-answer">
+                A: 录音功能可以离线使用。转写和AI纪要生成需要网络连接。录音会在有网络时自动上传。
+            </div>
+        </div>
+
+        <h2>系统要求</h2>
+        <ul>
+            <li><strong>iOS版本</strong>：iOS 17.0或更高</li>
+            <li><strong>存储空间</strong>：至少100MB可用空间</li>
+            <li><strong>网络</strong>：建议Wi-Fi或4G/5G网络</li>
+            <li><strong>麦克风权限</strong>：需要授权麦克风访问</li>
+        </ul>
+
+        <h2>故障排查</h2>
+
+        <h3>录音无声音</h3>
+        <ul>
+            <li>检查是否授予麦克风权限：设置 → 隐私 → 麦克风 → Pocket Minutes</li>
+            <li>确认手机未处于静音模式</li>
+            <li>尝试重启应用</li>
+        </ul>
+
+        <h3>上传失败</h3>
+        <ul>
+            <li>检查网络连接</li>
+            <li>确认是否有足够的配额剩余</li>
+            <li>在"录音列表"中点击失败的项目重试</li>
+        </ul>
+
+        <h3>应用崩溃</h3>
+        <ul>
+            <li>确保iOS系统是最新版本</li>
+            <li>删除并重新安装应用</li>
+            <li>如问题持续，请联系支持并提供崩溃日志</li>
+        </ul>
+
+        <div class="contact-box">
+            <h2>需要更多帮助？</h2>
+            <p>如果您的问题未在上方列出，请联系我们：</p>
+            <p><a href="mailto:support@pocketminutes.ai">support@pocketminutes.ai</a></p>
+            <p>我们通常在24小时内回复。</p>
+        </div>
+    </div>
+</body>
+</html>

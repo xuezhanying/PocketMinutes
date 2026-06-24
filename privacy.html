@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>隐私政策 - Pocket Minutes</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background: #f5f5f7;
+        }
+        .container { background: white; padding: 40px; border-radius: 12px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
+        h1 { font-size: 32px; margin-bottom: 10px; color: #1d1d1f; }
+        h2 { font-size: 24px; margin-top: 30px; margin-bottom: 15px; color: #1d1d1f; }
+        h3 { font-size: 18px; margin-top: 20px; margin-bottom: 10px; color: #1d1d1f; }
+        p { margin-bottom: 15px; color: #6e6e73; }
+        ul { margin-left: 20px; margin-bottom: 15px; }
+        li { margin-bottom: 8px; color: #6e6e73; }
+        .update-date { color: #86868b; font-size: 14px; margin-bottom: 30px; }
+        a { color: #0071e3; text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        .section { margin-bottom: 30px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>隐私政策</h1>
+        <p class="update-date">最后更新：2026年6月24日</p>
+
+        <div class="section">
+            <p>欢迎使用 Pocket Minutes（"我们"、"我们的"）。我们重视您的隐私，本隐私政策说明我们如何收集、使用和保护您的个人信息。</p>
+        </div>
+
+        <div class="section">
+            <h2>1. 我们收集的信息</h2>
+
+            <h3>1.1 账户信息</h3>
+            <ul>
+                <li><strong>Apple Sign In</strong>：当您使用Apple登录时，我们收集您的Apple用户标识符、姓名（如果您选择共享）和邮箱地址</li>
+                <li>这些信息用于创建和管理您的账户</li>
+            </ul>
+
+            <h3>1.2 录音数据</h3>
+            <ul>
+                <li><strong>音频文件</strong>：您录制的会议、对话音频</li>
+                <li><strong>转写文本</strong>：由AI服务生成的语音转文字内容</li>
+                <li><strong>会议纪要</strong>：由AI提取的摘要、决策和行动项</li>
+                <li><strong>元数据</strong>：录音时间、时长、语言等</li>
+            </ul>
+
+            <h3>1.3 使用数据</h3>
+            <ul>
+                <li>使用时长统计（用于订阅配额管理）</li>
+                <li>错误日志和崩溃报告</li>
+                <li>设备信息（iOS版本、设备型号）</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>2. 我们如何使用您的信息</h2>
+            <ul>
+                <li><strong>提供服务</strong>：处理您的录音，生成转写和会议纪要</li>
+                <li><strong>账户管理</strong>：维护您的登录状态和订阅信息</li>
+                <li><strong>服务改进</strong>：分析使用模式以改进产品功能</li>
+                <li><strong>支持服务</strong>：响应您的技术支持请求</li>
+                <li><strong>法律合规</strong>：遵守适用的法律法规</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>3. 数据存储与安全</h2>
+
+            <h3>3.1 数据存储位置</h3>
+            <ul>
+                <li><strong>本地存储</strong>：录音文件在上传前存储在您的设备上</li>
+                <li><strong>云端存储</strong>：上传后的音频文件存储在AWS S3（美国地区）</li>
+                <li><strong>数据库</strong>：转写文本和纪要存储在加密的PostgreSQL数据库中</li>
+            </ul>
+
+            <h3>3.2 安全措施</h3>
+            <ul>
+                <li>传输加密：所有网络通信使用HTTPS/TLS加密</li>
+                <li>访问控制：仅您本人可以访问您的录音和纪要</li>
+                <li>定期备份：数据定期备份以防止丢失</li>
+                <li>安全审计：定期进行安全评估和漏洞扫描</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>4. 第三方服务</h2>
+            <p>我们使用以下第三方服务处理数据：</p>
+            <ul>
+                <li><strong>Apple Sign In</strong>：用户身份验证（Apple隐私政策）</li>
+                <li><strong>AWS S3</strong>：音频文件存储（AWS隐私政策）</li>
+                <li><strong>Deepgram/OpenAI</strong>：语音转文字服务（各自隐私政策）</li>
+                <li><strong>Anthropic/OpenAI</strong>：AI会议纪要生成（各自隐私政策）</li>
+                <li><strong>Cloudflare</strong>：API托管和CDN服务（Cloudflare隐私政策）</li>
+            </ul>
+            <p>这些服务提供商均遵守严格的数据保护标准，仅在提供服务所需的范围内处理您的数据。</p>
+        </div>
+
+        <div class="section">
+            <h2>5. 数据保留</h2>
+            <ul>
+                <li><strong>录音文件</strong>：默认永久保存，直到您手动删除</li>
+                <li><strong>转写和纪要</strong>：随录音一起保存</li>
+                <li><strong>账户数据</strong>：在您删除账户后30天内完全删除</li>
+                <li><strong>使用日志</strong>：保留90天用于故障排查</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>6. 您的权利</h2>
+            <p>根据适用的数据保护法律，您拥有以下权利：</p>
+            <ul>
+                <li><strong>访问权</strong>：请求查看我们持有的您的个人数据</li>
+                <li><strong>更正权</strong>：更正不准确的个人信息</li>
+                <li><strong>删除权</strong>：请求删除您的个人数据（"被遗忘权"）</li>
+                <li><strong>导出权</strong>：以结构化格式导出您的数据</li>
+                <li><strong>撤回同意</strong>：随时撤回您的同意</li>
+            </ul>
+            <p>要行使这些权利，请通过应用内设置或联系我们：<a href="mailto:privacy@pocketminutes.ai">privacy@pocketminutes.ai</a></p>
+        </div>
+
+        <div class="section">
+            <h2>7. 儿童隐私</h2>
+            <p>Pocket Minutes 不面向13岁以下儿童。我们不会有意收集13岁以下儿童的个人信息。如果您发现我们收集了儿童的数据，请立即联系我们。</p>
+        </div>
+
+        <div class="section">
+            <h2>8. 隐私政策变更</h2>
+            <p>我们可能会不时更新本隐私政策。重大变更时，我们会通过应用内通知或邮件告知您。继续使用服务即表示您接受更新后的政策。</p>
+        </div>
+
+        <div class="section">
+            <h2>9. 联系我们</h2>
+            <p>如对本隐私政策有任何疑问，请联系：</p>
+            <ul>
+                <li>邮箱：<a href="mailto:privacy@pocketminutes.ai">privacy@pocketminutes.ai</a></li>
+                <li>技术支持：<a href="mailto:support@pocketminutes.ai">support@pocketminutes.ai</a></li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>
